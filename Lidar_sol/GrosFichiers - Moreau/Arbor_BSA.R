@@ -1,11 +1,5 @@
 #Lire avant le tutorial book de Jean-Romain https://r-lidar.github.io/arbor_book/
 
-install.packages('arbor', repos = c('https://r-lidar.r-universe.dev', 'https://cloud.r-project.org'))
-install.packages("lidR")
-install.packages("ggplot2")
-install.packages("RMCC")
-install.packages("future")
-
 library(lidR)
 library(arbor)
 library(ggplot2)

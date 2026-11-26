@@ -3,3 +3,17 @@
 *.tiff
 *.TIF
 *.TIFF
+*.laz
+
+# Jeu de données TLS européen (Zenodo) : téléchargé par Lidar_sol/Galice/telecharger_placettes.py
+Lidar_sol/Galice/donnees/
+Lidar_sol/Galice/resultats/
+Lidar_sol/Galice/*.log
+*.part
+*.dezip
+
+# Extractions IGN / Sentinel-2 de la zone BSA (régénérables)
+lidar_bsa/
+ortho_bsa/
+sentinel2_bsa*/
+visual_sentinel2_bsa/
